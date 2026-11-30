@@ -1,4 +1,4 @@
-<img width="871" height="228" alt="AUTOMATION- Automated Client Onboarding System" src="https://github.com/user-attachments/assets/5cfc0190-c9c4-4817-aa56-ac6c5efe96f3" />
+
 # Automated Client Onboarding System | n8n Workflow Automation
 
 ## Overview
